@@ -1,0 +1,5 @@
+- insert:
+    - id: pediatric-hodgkin-main
+      name: "@xyb-community/pediatric-hodgkin-workbench"
+      config:
+        root: !!js dshHomePath('pediatric-hodgkin')

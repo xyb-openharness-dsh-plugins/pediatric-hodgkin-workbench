@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/pediatric-hodgkin-workbench",
+  "title": "小童霍宝 · 儿童霍奇金淋巴瘤工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/pediatric-hodgkin-workbench",
+  "description": "面向儿童青少年霍奇金淋巴瘤（cHL/NLPHL）患儿家庭与临床随访的全周期个人健康工作台",
+  "slug": "pediatric-hodgkin-workbench",
+  "targetUsers": "儿童青少年霍奇金淋巴瘤患儿家长、儿童血液肿瘤专科随访医师",
+  "scenario": "儿童霍奇金淋巴瘤 Ann Arbor 分期、ABVD/OEPA/COPDAC 方案中期 PET-CT（Deauville 评分）评估与心肺/甲状腺/生殖远期毒性随访",
+  "completion": "首诊与分期分组、淋巴瘤全景看板、9大指标分组追踪（含5点一图秀与离散散点）、化疗/放疗记录与临床试验精准匹配",
+  "coreFlow": [
+    "建档/导入",
+    "Ann Arbor 分期与危险度",
+    "中期 PET Deauville 评估与一图秀",
+    "化疗/放疗记录",
+    "临床试验与科普"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.68
+}
